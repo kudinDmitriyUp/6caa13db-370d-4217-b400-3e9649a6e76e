@@ -56,7 +56,7 @@ export default function HomePage() {
             {
               title: "Morning Flow",
               description: "Dynamic movement to energize your body and clear your mind for the day. From €20.",
-              imageSrc: "https://img.b2bpic.net/free-photo/old-woman-doing-fitness-exercises_23-2149565532.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/old-woman-doing-fitness-exercises_23-2149565532.jpg?_wi=1",
               imageAlt: "instructor assisting student in yoga pose"
             },
             {
@@ -80,7 +80,7 @@ export default function HomePage() {
             {
               title: "Beginner Basics",
               description: "Step-by-step introduction to breathwork and essential yoga postures. From €20.",
-              imageSrc: "https://img.b2bpic.net/free-photo/old-woman-doing-fitness-exercises_23-2149565532.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/old-woman-doing-fitness-exercises_23-2149565532.jpg?_wi=2",
               imageAlt: "instructor assisting student in yoga pose"
             }
           ]}
